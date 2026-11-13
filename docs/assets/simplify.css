@@ -1026,7 +1026,32 @@ body.extra-deflist-vspace dt {
     }
 }
 
-/* Automatically generated blog landing-page list. */
+/* Blog category navigation and automatically generated landing-page lists. */
+
+.blog-category-nav {
+    align-items: center;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin: 36px 0 28px;
+}
+
+.blog-category-nav a {
+    border: 1px solid #bbb;
+    border-radius: 999px;
+    font-size: 0.9em;
+    line-height: 1.2;
+    padding: 6px 12px;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.blog-category-nav a.active {
+    background: #222;
+    border-color: #222;
+    color: #fff;
+    font-weight: 600;
+}
 
 .blog-index ul {
     list-style: none;
@@ -1050,6 +1075,17 @@ body.extra-deflist-vspace dt {
 }
 
 @media screen and (max-width: 480px) {
+    .blog-category-nav {
+        flex-wrap: nowrap;
+        gap: 8px;
+        margin-top: 28px;
+    }
+
+    .blog-category-nav a {
+        font-size: 0.78em;
+        padding: 5px 8px;
+    }
+
     .blog-index li {
         align-items: flex-start;
         flex-direction: column;
